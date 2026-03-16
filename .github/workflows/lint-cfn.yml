@@ -33,7 +33,7 @@ jobs:
           echo 'lint-cfn v1.4.0'
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6.0.2
 
       - name: Setup CloudFormation Formatter
         run: |
@@ -67,7 +67,7 @@ jobs:
           echo 'lint-cfn v1.4.0'
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6.0.2
 
       - name: Setup CloudFormation Linter
         uses: scottbrenner/cfn-lint-action@v2

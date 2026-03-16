@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.2
       - name: Cancel Previous Runs
         if: ${{ github.ref != 'refs/heads/develop' && github.ref != 'refs/heads/main' }}
         uses: styfle/cancel-workflow-action@0.12.1
